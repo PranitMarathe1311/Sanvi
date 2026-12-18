@@ -20,7 +20,7 @@ const CLIENT = {
   welcomeMessage:  "Hi there! I'm Sanvi, your AI assistant. How can I help you today?",
   errorMessage:    "Sorry, I'm having a little trouble right now. Please try again in a moment!",
   placeholder:     "Type your message...",
-  footerText:      "Powered by Replai",
+  footerText:      "Powered by Pranit Marathe",
   statusText:      "Online",
 
   // -- SIZE (pixels) --
